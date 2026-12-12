@@ -1,0 +1,2 @@
+age,bmi,mean,mean_se,mean_ci_lower,mean_ci_upper,obs_ci_lower,obs_ci_upper
+60,31.0,125.9,0.0,125.8,126.0,97.3,154.6
